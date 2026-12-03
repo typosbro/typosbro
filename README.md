@@ -48,7 +48,7 @@ not normal for one person.
 
 ### Writing + contact
 
-- Portfolio: [typosbro.github.io](https://typosbro.github.io/en/)
+- Portfolio: [typosbro.me](https://typosbro.me/en/)
 - X: [@typosbro63199](https://x.com/typosbro63199)
 - LinkedIn: [linkedin.com/in/typosbro54](https://www.linkedin.com/in/typosbro54/)
 - Email: [khasanjonovich@gmail.com](mailto:khasanjonovich@gmail.com)
