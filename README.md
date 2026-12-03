@@ -4,7 +4,7 @@ Android and full-stack engineer. I ship mobile apps end to end, and I stay
 until the release is live and stable.
 
 Seoul, South Korea (KST, UTC+9) — working remotely with teams anywhere.
-[typosbro.github.io](https://typosbro.github.io/en/) · khasanjonovich@gmail.com
+[typosbro.me](https://typosbro.me/en/) · khasanjonovich@gmail.com
 
 ---
 
